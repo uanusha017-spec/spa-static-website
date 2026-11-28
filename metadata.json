@@ -1,0 +1,8 @@
+{
+  "name": "Unique Beauty & Wellness Spa",
+  "description": "Unisex spa in Dharwad offering massage, physiotherapy, fitness, and beauty treatments with online appointment booking, wellness blog, and admin management panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
